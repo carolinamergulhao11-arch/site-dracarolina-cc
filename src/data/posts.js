@@ -7,8 +7,8 @@ export const POSTS = [
     excerpt: 'Barriga que cresce e cansaço que não passa costumam ser tratados como coisa da idade. Veja o que pode estar por trás desses sinais e o que um endocrinologista avalia.',
     description: 'Barriga e cansaço no homem nem sempre são só coisa da idade. Veja o que pode estar por trás, de hormônios a sono, e o que o endocrinologista avalia.',
     publicado: '2026-12-10',
-    image: '/assets/images/blog/post-barriga-cansaco-homem-o-que-investigar.webp',
-    imageAlt: 'Arte do artigo com uma xícara de café, um relógio de pulso, uma fita métrica, um copo de água e uma suculenta sobre uma mesa de madeira',
+    image: '/assets/images/blog/post-homem-cafe-barriga-cansaco.webp',
+    imageAlt: 'Arte do artigo com um homem de camisa verde segurando uma xícara de café, em uma cozinha iluminada pela manhã',
     tags: ['saúde do homem', 'gordura abdominal', 'cansaço', 'testosterona', 'metabolismo'],
     sections: [
       {
