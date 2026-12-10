@@ -1,5 +1,54 @@
 export const POSTS = [
   {
+    slug: 'barriga-cansaco-homem',
+    pagina: 'saude-do-homem',
+    category: 'Saúde do Homem',
+    title: 'Barriga e cansaço no homem: o que investigar',
+    excerpt: 'Barriga que cresce e cansaço que não passa costumam ser tratados como coisa da idade. Veja o que pode estar por trás desses sinais e o que um endocrinologista avalia.',
+    description: 'Barriga e cansaço no homem nem sempre são só coisa da idade. Veja o que pode estar por trás, de hormônios a sono, e o que o endocrinologista avalia.',
+    publicado: '2026-12-10',
+    image: '/assets/images/blog/post-barriga-cansaco-homem-o-que-investigar.webp',
+    imageAlt: 'Arte do artigo com uma xícara de café, um relógio de pulso, uma fita métrica, um copo de água e uma suculenta sobre uma mesa de madeira',
+    tags: ['saúde do homem', 'gordura abdominal', 'cansaço', 'testosterona', 'metabolismo'],
+    sections: [
+      {
+        heading: 'Dois sinais que costumam aparecer juntos',
+        paragraphs: [
+          'A calça que aperta na cintura e a energia que acaba antes do fim do dia. Para muitos homens, esses dois sinais chegam aos poucos. Por isso é fácil se acostumar com eles e colocar tudo na conta da idade, do trabalho ou da falta de tempo.',
+          'Mas barriga e cansaço muitas vezes têm causas em comum, e várias delas podem ser investigadas. Entender o que está por trás é o que permite escolher o que tratar primeiro.',
+        ],
+      },
+      {
+        heading: 'O que a barriga pode estar dizendo',
+        paragraphs: [
+          'A gordura abdominal não é só uma questão de aparência. A parte que se acumula entre os órgãos, chamada gordura visceral, é metabolicamente ativa. Ela está associada à resistência à insulina, ao aumento da glicose, a alterações no colesterol, à pressão alta e à gordura no fígado.',
+          'Muitas dessas alterações não dão sintomas no começo. Por isso a medida da cintura e alguns exames de sangue costumam revelar mais do que o número da balança.',
+        ],
+      },
+      {
+        heading: 'Por que o cansaço entra na mesma conta',
+        paragraphs: [
+          'Quando o corpo passa a lidar mal com a glicose, a energia ao longo do dia tende a oscilar, com sonolência depois das refeições e vontade de comer mais. A gordura abdominal também favorece o ronco e a apneia do sono, que interrompem o descanso mesmo quando a pessoa acha que dormiu a noite toda.',
+          'Somam-se a isso o estresse crônico, o sedentarismo e a perda gradual de massa muscular, que deixa as tarefas do dia a dia mais pesadas. Um fator puxa o outro, e o cansaço vira um ciclo.',
+        ],
+      },
+      {
+        heading: 'E a testosterona?',
+        paragraphs: [
+          'A testosterona baixa pode causar cansaço, queda da libido, perda de força e acúmulo de gordura. A relação também vale no sentido inverso: o excesso de gordura abdominal e o sono ruim tendem a reduzir a testosterona. Por isso não dá para avaliar um sem olhar o outro.',
+          'Ao mesmo tempo, nem todo homem cansado e com barriga tem testosterona baixa. O diagnóstico depende de sintomas compatíveis e de exames colhidos pela manhã, confirmados quando necessário. A reposição só é considerada quando o diagnóstico é confirmado, e não é indicada para ganho de massa muscular, desempenho ou estética.',
+        ],
+      },
+      {
+        heading: 'O que o endocrinologista costuma avaliar',
+        paragraphs: [
+          'A investigação começa pela conversa sobre rotina, sono, alimentação, atividade física, estresse, histórico familiar e medicamentos, suplementos ou hormônios em uso. Depois vêm a medida da cintura, a pressão, a composição corporal e os exames que fizerem sentido para o caso. Entre eles podem estar glicose, colesterol, função da tireoide, enzimas do fígado e, quando indicado, a testosterona.',
+          'Com esse quadro em mãos, o plano é montado para a sua realidade, e não a partir de uma fórmula pronta. Se a barriga e o cansaço vêm se arrastando há meses, vale tratar esses sinais como um ponto de partida, e não como algo que simplesmente faz parte da idade.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'emagrecimento-massa-muscular',
     pagina: 'emagrecimento',
     category: 'Emagrecimento',

@@ -212,7 +212,7 @@ export const PAGINAS = [
         a: 'Não. O atendimento é particular.',
       },
     ],
-    posts: ['emagrecimento-massa-muscular', 'composicao-corporal-massa-muscular', 'sono-estresse-emagrecimento'],
+    posts: ['barriga-cansaco-homem', 'emagrecimento-massa-muscular', 'sono-estresse-emagrecimento'],
   },
   {
     slug: 'composicao-corporal',
