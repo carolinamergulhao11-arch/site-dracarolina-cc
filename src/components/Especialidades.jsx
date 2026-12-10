@@ -11,6 +11,11 @@ const OUTRAS = [
     text: 'Transição menopáusica, terapia hormonal individualizada e impacto hormonal no peso e metabolismo, com atenção aos sintomas que muitas vezes são ignorados.',
   },
   {
+    title: 'Saúde do Homem',
+    to: '/saude-do-homem/',
+    text: 'Gordura abdominal, perda de massa muscular, cansaço e testosterona avaliados em conjunto, com atenção aos sinais que muitos homens costumam deixar para depois.',
+  },
+  {
     title: 'Composição Corporal e Massa Muscular',
     to: '/composicao-corporal/',
     text: 'Preservação e ganho de massa muscular, suplementação proteica orientada e prevenção do efeito sanfona.',

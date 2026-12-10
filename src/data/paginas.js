@@ -141,6 +141,80 @@ export const PAGINAS = [
     posts: ['menopausa-metabolismo', 'sono-estresse-emagrecimento'],
   },
   {
+    slug: 'saude-do-homem',
+    publicado: '2026-12-10',
+    menu: 'Saúde do homem',
+    titulo: 'Saúde do homem: endocrinologista em São Paulo',
+    description: 'Saúde do homem com endocrinologista em São Paulo: gordura abdominal, massa muscular, cansaço e testosterona avaliados em conjunto. Consulta presencial.',
+    eyebrow: 'Saúde do homem',
+    h1: ['Saúde do homem e', 'metabolismo'],
+    intro: [
+      'Barriga que cresce, cansaço que não passa, menos força e menos disposição. Muitos homens tratam esses sinais como coisa da idade e deixam para depois. Na endocrinologia, eles são o ponto de partida para investigar hormônios, metabolismo, sono e composição corporal.',
+      'A Dra. Carolina Mergulhão, endocrinologista e metabologista, atende homens em São Paulo, de forma presencial, com uma avaliação que olha para o corpo como um todo.',
+    ],
+    secoes: [
+      {
+        h: 'Quando a barriga é um sinal de saúde',
+        p: [
+          'A gordura que se acumula na região abdominal não fica só embaixo da pele. Parte dela se deposita entre os órgãos. Essa gordura visceral está ligada a maior risco de diabetes tipo 2, pressão alta, alterações no colesterol e gordura no fígado.',
+          'Por isso a medida da cintura e os exames de sangue dizem muito mais do que o peso sozinho. Quanto antes esses sinais são avaliados, mais opções existem para cuidar deles.',
+        ],
+      },
+      {
+        h: 'Emagrecer preservando o músculo',
+        p: [
+          'Com o passar dos anos, o corpo tende a perder massa muscular aos poucos. Esse processo pode se acelerar com sedentarismo, sono ruim ou um emagrecimento feito sem orientação.',
+          'O objetivo do acompanhamento é perder gordura preservando o músculo. Para isso, ele olha para a alimentação, a proteína, o treino de força e a composição corporal, e não só para o número da balança.',
+        ],
+      },
+      {
+        h: 'Testosterona baixa: o que investigar',
+        p: [
+          'Cansaço, queda da libido, perda de força, alterações de humor e ganho de gordura podem ter relação com a testosterona, mas também têm muitas outras causas. Por isso o diagnóstico não se baseia em um sintoma isolado nem em um único exame.',
+          'A avaliação considera os sintomas, o histórico e exames de sangue colhidos pela manhã, repetidos quando necessário. O excesso de gordura, o sono ruim e algumas doenças também podem reduzir a testosterona, e cuidar dessas causas faz parte do tratamento.',
+          'Quando há diagnóstico confirmado, a reposição é discutida em consulta, com seus riscos e benefícios e com acompanhamento próximo. Ela não é indicada para ganho de massa muscular, desempenho ou estética.',
+        ],
+      },
+      {
+        h: 'Sono, estresse e cansaço',
+        p: [
+          'Dormir mal afeta os hormônios, o apetite e a disposição. Ronco alto e pausas na respiração durante o sono são mais comuns em homens com gordura abdominal e podem indicar apneia do sono, que também se relaciona com o metabolismo e com a testosterona.',
+          'O estresse crônico entra na mesma conta. Entender esses fatores ajuda a decidir o que ajustar primeiro.',
+        ],
+      },
+      {
+        h: 'Como é a consulta',
+        p: [
+          'A primeira consulta é presencial e costuma levar de 1 a 2 horas, sem tempo engessado. A Dra. Carolina conversa sobre o seu histórico, a rotina, o sono e os medicamentos e suplementos em uso, e analisa os exames que você já tem.',
+          'Se você usa ou já usou hormônios ou anabolizantes, vale contar na consulta, sem receio de julgamento. Quando necessário, são pedidos exames complementares. Depois, a Dra. define com você o plano, com retornos para acompanhar e ajustar a conduta.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Barriga tem relação com testosterona?',
+        a: 'Pode ter. O excesso de gordura abdominal tende a reduzir a testosterona, e a testosterona baixa tende a favorecer o acúmulo de gordura. Por isso os dois são avaliados juntos, em consulta.',
+      },
+      {
+        q: 'Todo homem cansado precisa repor testosterona?',
+        a: 'Não. O cansaço tem muitas causas possíveis, como sono ruim, estresse, alterações da tireoide e do metabolismo. A reposição só é considerada quando há diagnóstico confirmado por sintomas e exames.',
+      },
+      {
+        q: 'Andropausa existe?',
+        a: 'O termo é popular, mas a queda da testosterona no homem costuma ser gradual e não acontece com todos, ao contrário da menopausa. Quando há sintomas, vale investigar.',
+      },
+      {
+        q: 'Quando procurar um endocrinologista?',
+        a: 'Quando houver aumento da barriga, cansaço persistente, perda de força, queda da libido, ronco com sono pouco reparador ou exames alterados, como glicose, colesterol ou enzimas do fígado.',
+      },
+      {
+        q: 'Vocês atendem por convênio?',
+        a: 'Não. O atendimento é particular.',
+      },
+    ],
+    posts: ['emagrecimento-massa-muscular', 'composicao-corporal-massa-muscular', 'sono-estresse-emagrecimento'],
+  },
+  {
     slug: 'composicao-corporal',
     menu: 'Composição corporal e massa muscular',
     titulo: 'Composição corporal e massa muscular',
@@ -294,7 +368,7 @@ export const PAGINAS = [
       {
         h: 'Áreas de atuação',
         p: [
-          'Emagrecimento e obesidade, saúde da mulher e menopausa, composição corporal e massa muscular, e a relação do sono e do estresse com o metabolismo.',
+          'Emagrecimento e obesidade, saúde da mulher e menopausa, saúde do homem, composição corporal e massa muscular, e a relação do sono e do estresse com o metabolismo.',
         ],
       },
     ],

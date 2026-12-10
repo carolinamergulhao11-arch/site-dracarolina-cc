@@ -218,7 +218,7 @@ const routes = [
     return {
       path,
       file: `${DIST}${path}index.html`,
-      lastmod: PUBLICADO,
+      lastmod: pagina.publicado ?? PUBLICADO,
       block: seoBlock({
         title: titulo,
         description: pagina.description,

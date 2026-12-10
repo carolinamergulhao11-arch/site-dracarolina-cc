@@ -16,6 +16,10 @@ export const PERGUNTAS = [
     a: 'Sim. Saúde da mulher e transição menopáusica são parte central do acompanhamento, com terapia hormonal individualizada quando indicada.',
   },
   {
+    q: 'A Dra. Carolina atende homens?',
+    a: 'Sim. Gordura abdominal, massa muscular, cansaço e saúde hormonal masculina fazem parte do acompanhamento, sempre com avaliação individual.',
+  },
+  {
     q: 'Como funciona a primeira consulta?',
     a: 'Chame no WhatsApp para agendar. Na consulta inicial, a Dra. Carolina avalia seu histórico, exames e objetivos para montar um plano de tratamento individualizado.',
   },
